@@ -15,3 +15,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - Restore the `uuid/v4` entrypoint on uuid 11.1.1 so deep imports keep working.
+- Pin `node-releases` to 2.0.44 so `vtex link` installs on builder-hub (Node 16); 2.0.45+ requires Node >=18.
